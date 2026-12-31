@@ -1,0 +1,14 @@
+# MATLAB gecici dosyalari
+*.asv
+*.autosave
+*.mex*
+slprj/
+
+# main her calistiginda yeniden uretir
+results/*.mat
+
+# Isletim sistemi ve Office
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
